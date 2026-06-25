@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  @page { size: A4; margin: 10mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", "Arial", sans-serif; color: #1a1a1a; margin: 0; }
+  .head { margin: 0 0 8px 0; }
+  h1 { font-size: 15pt; margin: 0; color: #0a2540; }
+  .how { font-size: 8.5pt; color: #5a6b7b; margin: 3px 0 0 0; }
+  .grid { display: flex; flex-wrap: wrap; gap: 0; }
+  .card {
+    width: 33.33%; height: 46mm;
+    border: 1px dashed #b8c4d0;
+    display: flex; flex-direction: column;
+    break-inside: avoid;
+  }
+  .front, .back { height: 50%; padding: 4px 7px; display: flex; flex-direction: column; justify-content: center; }
+  .front { border-bottom: 1px solid #0a2540; }
+  .back { transform: rotate(180deg); background: #f3f7fb; }
+  .tag { font-size: 6.5pt; text-transform: uppercase; letter-spacing: .4px; color: #8a97a3; margin-bottom: 2px; }
+  .q { font-size: 9pt; color: #1a1a1a; line-height: 1.2; }
+  .q .ru { display: block; color: #5a6b7b; font-size: 7.5pt; font-style: italic; margin-top: 1px; }
+  .a { font-size: 10.5pt; font-weight: bold; color: #1d7a3e; line-height: 1.2; }
+  .a .ru { display:block; color:#0a2540; font-size: 8pt; font-weight: normal; font-style: italic; margin-top: 1px; }
+  .scissors { font-size: 7pt; color: #b8c4d0; }
+.nav{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9pt;margin-bottom:14px;}.nav a{color:#2680c2;text-decoration:none;}@media print{.nav{display:none;}}
+</style>
+</head>
+<body>
+<div class="nav">← <a href="index.html">All documents</a> · <a href="pdf/exam-flashcards.pdf">Download PDF</a></div>
+
+<div class="head">
+  <h1>ВНЖ Exam — Flashcards (cut &amp; fold)</h1>
+  <p class="how"><strong>How to use:</strong> print → cut along the dashed boxes → fold each card in half on the solid line (answer goes behind). Flip the card top-over-bottom to reveal the answer right-side up. Front = question, back = answer.</p>
+</div>
+
+<div class="grid">
+
+  <!-- FACTS -->
+  <div class="card"><div class="front"><div class="tag">Fact</div><div class="q">Capital of Russia<span class="ru">Столица России</span></div></div><div class="back"><div class="a">Moscow<span class="ru">Москва</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Fact</div><div class="q">State language<span class="ru">Государственный язык</span></div></div><div class="back"><div class="a">Russian<span class="ru">русский</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Fact</div><div class="q">Head of state<span class="ru">Глава государства</span></div></div><div class="back"><div class="a">The President<span class="ru">Президент</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Law</div><div class="q">Presidential term<span class="ru">Срок полномочий Президента</span></div></div><div class="back"><div class="a">6 years<span class="ru">шесть лет</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Law</div><div class="q">Constitution adopted<span class="ru">Конституция РФ принята</span></div></div><div class="back"><div class="a">12 Dec 1993<span class="ru">12 декабря 1993 г.</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Fact</div><div class="q">Constitution Day<span class="ru">День Конституции</span></div></div><div class="back"><div class="a">12 December<span class="ru">12 декабря</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Law</div><div class="q">Highest value in the RF<span class="ru">Высшая ценность в РФ</span></div></div><div class="back"><div class="a">The person, their rights &amp; freedoms<span class="ru">человек, его права и свободы</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Fact</div><div class="q">Parliament of Russia<span class="ru">Парламент России</span></div></div><div class="back"><div class="a">Federal Assembly<span class="ru">Федеральное Собрание</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Fact</div><div class="q">Flag colors (top→bottom)<span class="ru">Цвета флага</span></div></div><div class="back"><div class="a">white–blue–red<span class="ru">бело-сине-красный</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Law</div><div class="q">Migration registration after entry<span class="ru">Миграционный учёт</span></div></div><div class="back"><div class="a">within 7 working days<span class="ru">7 рабочих дней</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Law</div><div class="q">Form of government<span class="ru">Форма правления</span></div></div><div class="back"><div class="a">a republic<span class="ru">республика</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Law</div><div class="q">Supreme law of the country<span class="ru">Высший закон страны</span></div></div><div class="back"><div class="a">the Constitution<span class="ru">Конституция РФ</span></div></div></div>
+
+  <!-- HISTORY -->
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">Christianity in Rus adopted under prince…<span class="ru">Христианство принято при князе…</span></div></div><div class="back"><div class="a">Vladimir (988)<span class="ru">Владимире</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">Battle of Kulikovo<span class="ru">Куликовская битва</span></div></div><div class="back"><div class="a">1380</div></div></div>
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">1612 — Minin &amp; Pozharsky freed Moscow from…<span class="ru">…освободили Москву от…</span></div></div><div class="back"><div class="a">the Poles<span class="ru">поляков</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">Lomonosov co-founded…<span class="ru">Ломоносов — создатель…</span></div></div><div class="back"><div class="a">the Academy of Sciences<span class="ru">Академии наук</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">The "Decembrists" were…<span class="ru">Декабристы — это…</span></div></div><div class="back"><div class="a">the 1825 uprising<span class="ru">восстание 1825 г.</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">Late-19th-c. liberal reforms under…<span class="ru">Реформы при…</span></div></div><div class="back"><div class="a">Alexander II<span class="ru">Александре II</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">Leader of the Bolshevik party<span class="ru">Лидер большевиков</span></div></div><div class="back"><div class="a">V.I. Lenin<span class="ru">В.И. Ленин</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">World's first cosmonaut<span class="ru">Первый космонавт</span></div></div><div class="back"><div class="a">Yuri Gagarin (1961)<span class="ru">Ю.А. Гагарин</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">History</div><div class="q">Victory Day<span class="ru">День Победы</span></div></div><div class="back"><div class="a">9 May<span class="ru">9 мая</span></div></div></div>
+  <div class="card"><div class="front"><div class="tag">Fact</div><div class="q">Russia Day<span class="ru">День России</span></div></div><div class="back"><div class="a">12 June<span class="ru">12 июня</span></div></div></div>
+
+</div>
+
+</body>
+</html>
